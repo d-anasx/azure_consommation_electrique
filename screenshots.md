@@ -32,7 +32,8 @@
 
 ### Building a visual machine learning pipeline using Azure ML Designer and connecting the previously registered data asset as the input dataset.
 
-![alt text](<Capture d'écran 2026-11-26 142835.png>)
+![alt text](<Capture d'écran 2026-11-26 170542.png>)
+![alt text](<Capture d'écran 2026-11-26 170605.png>)
 
 ### Converting the training workflow into a real-time inference pipeline using the Create inference pipeline → Real-time inference pipeline option in Azure ML Designer.
 
